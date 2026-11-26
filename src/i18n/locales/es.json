@@ -1,0 +1,92 @@
+{
+  "app": {
+    "title": "Cuestionario de Investigación Educativa",
+    "changeLanguage": "Cambiar idioma",
+    "requiredBadge": "Obligatoria",
+    "optionalBadge": "Opcional"
+  },
+  "navigation": {
+    "back": "Atrás",
+    "next": "Siguiente",
+    "submit": "Enviar cuestionario",
+    "submitting": "Enviando..."
+  },
+  "identification": {
+    "title": "Datos iniciales",
+    "subtitle": "Por favor, indícanos quién responde este cuestionario para adaptar las preguntas.",
+    "fullNameLabel": "Nombre y apellidos (o código identificador)",
+    "fullNamePlaceholder": "Ej. María García López",
+    "fullNameHelper": "Solo se utiliza de forma cifrada para evitar respuestas duplicadas.",
+    "roleLabel": "¿Quién responde el cuestionario?",
+    "roles": {
+      "student": "Alumno / Alumna",
+      "studentDesc": "Estudio en este centro educativo",
+      "family": "Familiar",
+      "familyDesc": "Madre, padre o tutor/a legal"
+    },
+    "ageLabel": "Edad",
+    "agePlaceholder": "Ej. 14",
+    "courseLabel": "Curso",
+    "studentCourseLabel": "Curso del estudiante",
+    "coursePlaceholder": "Selecciona un curso",
+    "familyRelationLabel": "Relación con el estudiante",
+    "familyRelations": {
+      "mother": "Madre",
+      "father": "Padre",
+      "legal_guardian": "Tutor/a legal",
+      "other": "Otro familiar"
+    },
+    "courses": {
+      "primaria_5_6": "5º / 6º de Primaria",
+      "eso_1": "1º de ESO",
+      "eso_2": "2º de ESO",
+      "eso_3": "3º de ESO",
+      "eso_4": "4º de ESO",
+      "bach_1": "1º de Bachillerato",
+      "bach_2": "2º de Bachillerato",
+      "fp": "Formación Profesional (FP)"
+    }
+  },
+  "survey": {
+    "progressLabel": "Pregunta {current} de {total}",
+    "likertLabels": {
+      "1": "Muy en desacuerdo",
+      "2": "En desacuerdo",
+      "3": "Neutral",
+      "4": "De acuerdo",
+      "5": "Muy de acuerdo"
+    },
+    "multipleHint": "Puedes seleccionar varias opciones",
+    "charactersLabel": "caracteres"
+  },
+  "consent": {
+    "title": "Protección de Datos y Consentimiento",
+    "subtitle": "Último paso antes de finalizar tu participación.",
+    "gdprHeading": "Información básica sobre Protección de Datos (RGPD / LOPDGDD)",
+    "gdprBody1": "Los datos recogidos en este cuestionario se utilizarán exclusivamente con fines de investigación académica en el ámbito educativo (Trabajo Fin de Máster).",
+    "gdprBody2": "Tu participación es totalmente voluntaria y confidencial. Tu nombre no se almacena en la base de datos de respuestas: se transforma automáticamente en un código cifrado irreversible (hash) únicamente para evitar envíos duplicados.",
+    "gdprBody3": "Los resultados se analizarán de forma global y estadística, sin identificar individualmente a ningún participante. Puedes ejercer tus derechos de acceso, rectificación o supresión contactando con el equipo investigador del centro.",
+    "checkboxLabel": "He leído la información sobre protección de datos y doy mi consentimiento informado para participar en esta investigación académica.",
+    "summaryTitle": "Resumen de participación",
+    "summaryRole": "Perfil",
+    "summaryCourse": "Curso",
+    "summaryAnswered": "Preguntas respondidas"
+  },
+  "thankYou": {
+    "title": "¡Muchas gracias por tu participación!",
+    "subtitle": "Tu respuesta se ha registrado correctamente. Tu opinión es muy valiosa para mejorar nuestro centro educativo.",
+    "newResponseButton": "Realizar otra respuesta en este dispositivo",
+    "deviceNote": "Al pulsar este botón se borrarán los datos anteriores de esta pantalla para que otra persona pueda responder con privacidad."
+  },
+  "errors": {
+    "requiredField": "Por favor, completa este campo antes de continuar.",
+    "invalidAge": "Introduce una edad válida entre 6 y 25 años.",
+    "requiredQuestion": "Esta pregunta es obligatoria. Selecciona o escribe una respuesta para continuar.",
+    "consentRequired": "Debes aceptar el consentimiento informado para poder enviar el cuestionario.",
+    "duplicateTitle": "Respuesta ya registrada",
+    "duplicateMessage": "Ya consta una participación registrada con estos mismos datos identificativos. Si otra persona desea responder en este mismo dispositivo, puede volver al inicio o revisar sus datos.",
+    "duplicateBackButton": "Revisar mis datos",
+    "duplicateResetButton": "Responder como otra persona",
+    "networkError": "No se pudo guardar la respuesta. Comprueba tu conexión a internet e inténtalo de nuevo."
+  }
+}

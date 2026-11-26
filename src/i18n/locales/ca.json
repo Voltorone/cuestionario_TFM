@@ -1,0 +1,92 @@
+{
+  "app": {
+    "title": "Qüestionari d'Investigació Educativa",
+    "changeLanguage": "Canviar d'idioma",
+    "requiredBadge": "Obligatòria",
+    "optionalBadge": "Opcional"
+  },
+  "navigation": {
+    "back": "Enrere",
+    "next": "Següent",
+    "submit": "Enviar qüestionari",
+    "submitting": "Enviant..."
+  },
+  "identification": {
+    "title": "Dades inicials",
+    "subtitle": "Per favor, indica'ns qui respon aquest qüestionari per a adaptar les preguntes.",
+    "fullNameLabel": "Nom i cognoms (o codi identificador)",
+    "fullNamePlaceholder": "Ex. Maria Garcia López",
+    "fullNameHelper": "Només s'utilitza de manera xifrada per a evitar respostes duplicades.",
+    "roleLabel": "Qui respon el qüestionari?",
+    "roles": {
+      "student": "Alumne / Alumna",
+      "studentDesc": "Studie en aquest centre educatiu",
+      "family": "Familiar",
+      "familyDesc": "Mare, pare o tutor/a legal"
+    },
+    "ageLabel": "Edat",
+    "agePlaceholder": "Ex. 14",
+    "courseLabel": "Curs",
+    "studentCourseLabel": "Curs de l'estudiant",
+    "coursePlaceholder": "Selecciona un curs",
+    "familyRelationLabel": "Relació amb l'estudiant",
+    "familyRelations": {
+      "mother": "Mare",
+      "father": "Pare",
+      "legal_guardian": "Tutor/a legal",
+      "other": "Altre familiar"
+    },
+    "courses": {
+      "primaria_5_6": "5é / 6é de Primària",
+      "eso_1": "1r d'ESO",
+      "eso_2": "2n d'ESO",
+      "eso_3": "3r d'ESO",
+      "eso_4": "4t d'ESO",
+      "bach_1": "1r de Batxillerat",
+      "bach_2": "2n de Batxillerat",
+      "fp": "Formació Professional (FP)"
+    }
+  },
+  "survey": {
+    "progressLabel": "Pregunta {current} de {total}",
+    "likertLabels": {
+      "1": "Molt en desacord",
+      "2": "En desacord",
+      "3": "Neutral",
+      "4": "D'acord",
+      "5": "Molt d'acord"
+    },
+    "multipleHint": "Pots seleccionar diverses opcions",
+    "charactersLabel": "caràcters"
+  },
+  "consent": {
+    "title": "Protecció de Dades i Consentiment",
+    "subtitle": "Últim pas abans de finalitzar la teua participació.",
+    "gdprHeading": "Informació bàsica sobre Protecció de Dades (RGPD / LOPDGDD)",
+    "gdprBody1": "Les dades recollides en aquest qüestionari s'utilitzaran exclusivament amb finalitats d'investigació acadèmica en l'àmbit educatiu (Treball de Fi de Màster).",
+    "gdprBody2": "La teua participació és totalment voluntària i confidencial. El teu nom no s'emmagatzema en la base de dades de respostes: es transforma automàticament en un codi xifrat irreversible (hash) únicament per a evitar enviaments duplicats.",
+    "gdprBody3": "Els resultats s'analitzaran de manera global i estadística, sense identificar individualment cap participant. Pots exercir els teus drets d'accés, rectificació o supressió contactant amb l'equip investigador del centre.",
+    "checkboxLabel": "He llegit la informació sobre protecció de dades i done el meu consentiment informat per a participar en aquesta investigació acadèmica.",
+    "summaryTitle": "Resum de participació",
+    "summaryRole": "Perfil",
+    "summaryCourse": "Curs",
+    "summaryAnswered": "Preguntes respostes"
+  },
+  "thankYou": {
+    "title": "Moltes gràcies per la teua participació!",
+    "subtitle": "La teua resposta s'ha registrat correctament. La teua opinió és molt valuosa per a millorar el nostre centre educatiu.",
+    "newResponseButton": "Realitzar una altra resposta en aquest dispositiu",
+    "deviceNote": "En prémer aquest botó s'esborraran les dades anteriors d'aquesta pantalla perquè una altra persona puga respondre amb privacitat."
+  },
+  "errors": {
+    "requiredField": "Per favor, completa aquest camp abans de continuar.",
+    "invalidAge": "Introdueix una edat vàlida entre 6 i 25 anys.",
+    "requiredQuestion": "Aquesta pregunta és obligatòria. Selecciona o escriu una resposta per a continuar.",
+    "consentRequired": "Has d'acceptar el consentiment informat per a poder enviar el qüestionari.",
+    "duplicateTitle": "Resposta ja registrada",
+    "duplicateMessage": "Ja consta una participació registrada amb aquestes mateixes dades identificatives. Si una altra persona vol respondre en aquest mateix dispositiu, pot tornar a l'inici o revisar les seues dades.",
+    "duplicateBackButton": "Revisar les meues dades",
+    "duplicateResetButton": "Respondre com una altra persona",
+    "networkError": "No s'ha pogut guardar la resposta. Comprova la connexió a internet i torna-ho a intentar."
+  }
+}

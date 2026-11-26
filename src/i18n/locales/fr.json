@@ -1,0 +1,92 @@
+{
+  "app": {
+    "title": "Questionnaire de Recherche Éducative",
+    "changeLanguage": "Changer de langue",
+    "requiredBadge": "Obligatoire",
+    "optionalBadge": "Optionnel"
+  },
+  "navigation": {
+    "back": "Précédent",
+    "next": "Suivant",
+    "submit": "Envoyer le questionnaire",
+    "submitting": "Envoi en cours..."
+  },
+  "identification": {
+    "title": "Informations initiales",
+    "subtitle": "Veuillez nous indiquer qui répond à ce questionnaire afin d'adapter les questions.",
+    "fullNameLabel": "Nom et prénom (ou code identifiant)",
+    "fullNamePlaceholder": "Ex. Camille Martin",
+    "fullNameHelper": "Utilisé uniquement sous forme chiffrée pour éviter les réponses en double.",
+    "roleLabel": "Qui répond au questionnaire ?",
+    "roles": {
+      "student": "Élève",
+      "studentDesc": "J'étudie dans cet établissement",
+      "family": "Membre de la famille",
+      "familyDesc": "Mère, père ou tuteur/trice légal(e)"
+    },
+    "ageLabel": "Âge",
+    "agePlaceholder": "Ex. 14",
+    "courseLabel": "Classe / Niveau",
+    "studentCourseLabel": "Classe de l'élève",
+    "coursePlaceholder": "Sélectionnez un niveau",
+    "familyRelationLabel": "Lien avec l'élève",
+    "familyRelations": {
+      "mother": "Mère",
+      "father": "Père",
+      "legal_guardian": "Tuteur/trice légal(e)",
+      "other": "Autre membre de la famille"
+    },
+    "courses": {
+      "primaria_5_6": "Primaire 5e / 6e",
+      "eso_1": "1re ESO (5e)",
+      "eso_2": "2e ESO (4e)",
+      "eso_3": "3e ESO (3e)",
+      "eso_4": "4e ESO (2de)",
+      "bach_1": "1re Baccalauréat (1re)",
+      "bach_2": "2e Baccalauréat (Terminale)",
+      "fp": "Formation Professionnelle (FP)"
+    }
+  },
+  "survey": {
+    "progressLabel": "Question {current} sur {total}",
+    "likertLabels": {
+      "1": "Pas du tout d'accord",
+      "2": "Pas d'accord",
+      "3": "Neutre",
+      "4": "D'accord",
+      "5": "Tout à fait d'accord"
+    },
+    "multipleHint": "Vous pouvez sélectionner plusieurs options",
+    "charactersLabel": "caractères"
+  },
+  "consent": {
+    "title": "Protection des Données et Consentement",
+    "subtitle": "Dernière étape avant de finaliser votre participation.",
+    "gdprHeading": "Informations de base sur la Protection des Données (RGPD / LOPDGDD)",
+    "gdprBody1": "Les données recueillies dans ce questionnaire seront utilisées exclusivement à des fins de recherche académique dans le domaine éducatif (Mémoire de Master).",
+    "gdprBody2": "Votre participation est entièrement volontaire et confidentielle. Votre nom n'est pas enregistré dans la base de données des réponses : il est automatiquement converti en un code chiffré irréversible (hash) uniquement pour éviter les envois en double.",
+    "gdprBody3": "Les résultats seront analysés de manière globale et statistique, sans identifier individuellement aucun participant. Vous pouvez exercer vos droits d'accès, de rectification ou de suppression en contactant l'équipe de recherche de l'établissement.",
+    "checkboxLabel": "J'ai lu les informations relatives à la protection des données et je donne mon consentement éclairé pour participer à cette recherche académique.",
+    "summaryTitle": "Résumé de participation",
+    "summaryRole": "Profil",
+    "summaryCourse": "Niveau",
+    "summaryAnswered": "Questions répondues"
+  },
+  "thankYou": {
+    "title": "Merci beaucoup pour votre participation !",
+    "subtitle": "Votre réponse a été enregistrée avec succès. Votre avis est très précieux pour améliorer notre établissement.",
+    "newResponseButton": "Effectuer une autre réponse sur cet appareil",
+    "deviceNote": "En appuyant sur ce bouton, les données précédentes seront effacées de cet écran afin qu'une autre personne puisse répondre en toute confidentialité."
+  },
+  "errors": {
+    "requiredField": "Veuillez remplir ce champ avant de continuer.",
+    "invalidAge": "Veuillez saisir un âge valide entre 6 et 25 ans.",
+    "requiredQuestion": "Cette question est obligatoire. Sélectionnez ou écrivez une réponse pour continuer.",
+    "consentRequired": "Vous devez accepter le consentement éclairé pour envoyer le questionnaire.",
+    "duplicateTitle": "Réponse déjà enregistrée",
+    "duplicateMessage": "Une participation avec ces mêmes informations d'identification est déjà enregistrée. Si une autre personne souhaite répondre sur ce même appareil, elle peut recommencer ou vérifier ses informations.",
+    "duplicateBackButton": "Vérifier mes informations",
+    "duplicateResetButton": "Répondre en tant qu'autre personne",
+    "networkError": "Impossible d'enregistrer votre réponse. Vérifiez votre connexion internet et réessayez."
+  }
+}

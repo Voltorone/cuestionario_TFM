@@ -1,0 +1,92 @@
+{
+  "app": {
+    "title": "Academic Research Questionnaire",
+    "changeLanguage": "Change language",
+    "requiredBadge": "Required",
+    "optionalBadge": "Optional"
+  },
+  "navigation": {
+    "back": "Back",
+    "next": "Next",
+    "submit": "Submit questionnaire",
+    "submitting": "Submitting..."
+  },
+  "identification": {
+    "title": "Initial Information",
+    "subtitle": "Please tell us who is completing this questionnaire so we can tailor the questions.",
+    "fullNameLabel": "Full name (or identifier code)",
+    "fullNamePlaceholder": "e.g. Alex Johnson",
+    "fullNameHelper": "It is only used in encrypted form to prevent duplicate submissions.",
+    "roleLabel": "Who is answering the questionnaire?",
+    "roles": {
+      "student": "Student",
+      "studentDesc": "I study at this school",
+      "family": "Family Member",
+      "familyDesc": "Mother, father, or legal guardian"
+    },
+    "ageLabel": "Age",
+    "agePlaceholder": "e.g. 14",
+    "courseLabel": "Grade / Year",
+    "studentCourseLabel": "Student's grade / year",
+    "coursePlaceholder": "Select a grade",
+    "familyRelationLabel": "Relationship to the student",
+    "familyRelations": {
+      "mother": "Mother",
+      "father": "Father",
+      "legal_guardian": "Legal guardian",
+      "other": "Other family member"
+    },
+    "courses": {
+      "primaria_5_6": "Primary 5th / 6th",
+      "eso_1": "1st ESO (Grade 7)",
+      "eso_2": "2nd ESO (Grade 8)",
+      "eso_3": "3rd ESO (Grade 9)",
+      "eso_4": "4th ESO (Grade 10)",
+      "bach_1": "1st Baccalaureate (Grade 11)",
+      "bach_2": "2nd Baccalaureate (Grade 12)",
+      "fp": "Vocational Training (FP)"
+    }
+  },
+  "survey": {
+    "progressLabel": "Question {current} of {total}",
+    "likertLabels": {
+      "1": "Strongly disagree",
+      "2": "Disagree",
+      "3": "Neutral",
+      "4": "Agree",
+      "5": "Strongly agree"
+    },
+    "multipleHint": "You can select multiple options",
+    "charactersLabel": "characters"
+  },
+  "consent": {
+    "title": "Data Protection & Informed Consent",
+    "subtitle": "Final step before completing your participation.",
+    "gdprHeading": "Basic Data Protection Information (GDPR / LOPDGDD)",
+    "gdprBody1": "The data collected in this questionnaire will be used exclusively for academic research in the educational field (Master's Thesis).",
+    "gdprBody2": "Your participation is completely voluntary and confidential. Your name is never stored in the response database: it is automatically converted into an irreversible encrypted code (hash) solely to prevent duplicate submissions.",
+    "gdprBody3": "Results will be analyzed statistically and in aggregate, without identifying any individual participant. You may exercise your rights of access, rectification, or erasure by contacting the school's research team.",
+    "checkboxLabel": "I have read the data protection information and give my informed consent to participate in this academic research.",
+    "summaryTitle": "Participation summary",
+    "summaryRole": "Profile",
+    "summaryCourse": "Grade",
+    "summaryAnswered": "Questions answered"
+  },
+  "thankYou": {
+    "title": "Thank you very much for participating!",
+    "subtitle": "Your response has been recorded successfully. Your feedback is very valuable to help improve our school.",
+    "newResponseButton": "Submit another response on this device",
+    "deviceNote": "Pressing this button clears the previous data from this screen so another person can respond privately."
+  },
+  "errors": {
+    "requiredField": "Please complete this field before continuing.",
+    "invalidAge": "Please enter a valid age between 6 and 25.",
+    "requiredQuestion": "This question is required. Please select or write an answer to continue.",
+    "consentRequired": "You must accept the informed consent to submit the questionnaire.",
+    "duplicateTitle": "Response already recorded",
+    "duplicateMessage": "A response with these same identifying details has already been recorded. If another person wants to answer on this same device, they can start over or review their details.",
+    "duplicateBackButton": "Review my details",
+    "duplicateResetButton": "Answer as another person",
+    "networkError": "Could not save your response. Please check your internet connection and try again."
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "app": {
+    "title": "Chestionar de Cercetare Educațională",
+    "changeLanguage": "Schimbă limba",
+    "requiredBadge": "Obligatoriu",
+    "optionalBadge": "Opțional"
+  },
+  "navigation": {
+    "back": "Înapoi",
+    "next": "Următorul",
+    "submit": "Trimite chestionarul",
+    "submitting": "Se trimite..."
+  },
+  "identification": {
+    "title": "Date inițiale",
+    "subtitle": "Vă rugăm să ne indicați cine completează acest chestionar pentru a adapta întrebările.",
+    "fullNameLabel": "Nume și prenume (sau cod de identificare)",
+    "fullNamePlaceholder": "Ex. Andrei Popescu",
+    "fullNameHelper": "Este utilizat doar în formă criptată pentru a preveni răspunsurile duplicate.",
+    "roleLabel": "Cine răspunde la chestionar?",
+    "roles": {
+      "student": "Elev / Elevă",
+      "studentDesc": "Studiez în această unitate de învățământ",
+      "family": "Membru al familiei",
+      "familyDesc": "Mamă, tată sau tutore legal"
+    },
+    "ageLabel": "Vârsta",
+    "agePlaceholder": "Ex. 14",
+    "courseLabel": "Clasa / Nivelul",
+    "studentCourseLabel": "Clasa elevului",
+    "coursePlaceholder": "Selectează o clasă",
+    "familyRelationLabel": "Relația cu elevul",
+    "familyRelations": {
+      "mother": "Mamă",
+      "father": "Tată",
+      "legal_guardian": "Tutore legal",
+      "other": "Alt membru al familiei"
+    },
+    "courses": {
+      "primaria_5_6": "Primară 5 / 6",
+      "eso_1": "1º ESO (Clasa a VII-a)",
+      "eso_2": "2º ESO (Clasa a VIII-a)",
+      "eso_3": "3º ESO (Clasa a IX-a)",
+      "eso_4": "4º ESO (Clasa a X-a)",
+      "bach_1": "1º Bacalaureat (Clasa a XI-a)",
+      "bach_2": "2º Bacalaureat (Clasa a XII-a)",
+      "fp": "Învățământ Profesional (FP)"
+    }
+  },
+  "survey": {
+    "progressLabel": "Întrebarea {current} din {total}",
+    "likertLabels": {
+      "1": "Dezacord total",
+      "2": "Dezacord",
+      "3": "Neutru",
+      "4": "De acord",
+      "5": "Acord total"
+    },
+    "multipleHint": "Puteți selecta mai multe opțiuni",
+    "charactersLabel": "caractere"
+  },
+  "consent": {
+    "title": "Protecția Datelor și Consimțământ",
+    "subtitle": "Ultimul pas înainte de a finaliza participarea.",
+    "gdprHeading": "Informații de bază privind Protecția Datelor (RGPD / LOPDGDD)",
+    "gdprBody1": "Datele colectate în acest chestionar vor fi utilizate exclusiv în scopuri de cercetare academică în domeniul educațional (Lucrare de Disertație).",
+    "gdprBody2": "Participarea dumneavoastră este complet voluntară și confidențială. Numele nu este stocat în baza de date cu răspunsuri: este transformat automat într-un cod criptat ireversibil (hash) doar pentru a evita trimiterile duplicate.",
+    "gdprBody3": "Rezultatele vor fi analizate global și statistic, fără a identifica individual niciun participant. Vă puteți exercita drepturile de acces, rectificare sau ștergere contactând echipa de cercetare a școlii.",
+    "checkboxLabel": "Am citit informațiile privind protecția datelor și îmi dau consimțământul informat pentru a participa la această cercetare academică.",
+    "summaryTitle": "Rezumatul participării",
+    "summaryRole": "Profil",
+    "summaryCourse": "Clasa",
+    "summaryAnswered": "Întrebări completate"
+  },
+  "thankYou": {
+    "title": "Vă mulțumim mult pentru participare!",
+    "subtitle": "Răspunsul dumneavoastră a fost înregistrat cu succes. Opinia dumneavoastră este foarte valoroasă pentru îmbunătățirea școlii noastre.",
+    "newResponseButton": "Completează un alt răspuns pe acest dispozitiv",
+    "deviceNote": "Apăsând acest buton se vor șterge datele anterioare de pe acest ecran pentru ca o altă persoană să poată răspunde în condiții de confidențialitate."
+  },
+  "errors": {
+    "requiredField": "Vă rugăm să completați acest câmp înainte de a continua.",
+    "invalidAge": "Introduceți o vârstă validă între 6 și 25 de ani.",
+    "requiredQuestion": "Această întrebare este obligatorie. Selectați sau scrieți un răspuns pentru a continua.",
+    "consentRequired": "Trebuie să acceptați consimțământul informat pentru a trimite chestionarul.",
+    "duplicateTitle": "Răspuns deja înregistrat",
+    "duplicateMessage": "Există deja o participare înregistrată cu aceleași date de identificare. Dacă o altă persoană dorește să răspundă pe același dispozitiv, poate începe din nou sau își poate verifica datele.",
+    "duplicateBackButton": "Verifică datele mele",
+    "duplicateResetButton": "Răspunde ca altă persoană",
+    "networkError": "Nu s-a putut salva răspunsul. Verificați conexiunea la internet și încercați din nou."
+  }
+}

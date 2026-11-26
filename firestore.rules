@@ -1,0 +1,28 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Colección principal de respuestas del cuestionario.
+    // La aplicación realiza las lecturas y escrituras a través de Next.js API Routes
+    // usando Firebase Admin SDK, por lo que el acceso directo desde el cliente
+    // queda bloqueado por seguridad y cumplimiento RGPD/LOPDGDD.
+    //
+    // Si en algún momento decides habilitar escritura directa desde cliente,
+    // descomenta la regla de `create` con validación de esquema.
+    match /responses/{responseId} {
+      allow read, write: if false;
+
+      // Ejemplo alternativo si se usara SDK cliente directo:
+      // allow create: if request.resource.data.consentAccepted == true
+      //   && request.resource.data.participantHash is string
+      //   && request.resource.data.selectedLanguage in ['es', 'ca', 'ar', 'ro', 'zh', 'en', 'fr']
+      //   && request.resource.data.role in ['student', 'family'];
+      // allow read, update, delete: if false;
+    }
+
+    // Colección auxiliar para índice de hashes antiduplicados
+    match /participant_hashes/{hashId} {
+      allow read, write: if false;
+    }
+  }
+}

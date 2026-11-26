@@ -1,0 +1,92 @@
+{
+  "app": {
+    "title": "教育研究调查问卷",
+    "changeLanguage": "切换语言",
+    "requiredBadge": "必答",
+    "optionalBadge": "选答"
+  },
+  "navigation": {
+    "back": "上一步",
+    "next": "下一步",
+    "submit": "提交问卷",
+    "submitting": "正在提交..."
+  },
+  "identification": {
+    "title": "基本信息",
+    "subtitle": "请告诉我们是谁在填写此问卷，以便为您匹配相应的问题。",
+    "fullNameLabel": "姓名（或识别代码）",
+    "fullNamePlaceholder": "例如：张伟",
+    "fullNameHelper": "仅以加密形式使用，用于防止重复提交。",
+    "roleLabel": "谁在填写此问卷？",
+    "roles": {
+      "student": "学生",
+      "studentDesc": "我在本校就读",
+      "family": "家长 / 家庭成员",
+      "familyDesc": "母亲、父亲或法定监护人"
+    },
+    "ageLabel": "年龄",
+    "agePlaceholder": "例如：14",
+    "courseLabel": "年级",
+    "studentCourseLabel": "学生所在年级",
+    "coursePlaceholder": "请选择年级",
+    "familyRelationLabel": "与学生的关系",
+    "familyRelations": {
+      "mother": "母亲",
+      "father": "父亲",
+      "legal_guardian": "法定监护人",
+      "other": "其他亲属"
+    },
+    "courses": {
+      "primaria_5_6": "小学五 / 六年级",
+      "eso_1": "初中一年级 (1º ESO)",
+      "eso_2": "初中二年级 (2º ESO)",
+      "eso_3": "初中三年级 (3º ESO)",
+      "eso_4": "初中四年级 (4º ESO)",
+      "bach_1": "高中一年级 (1º Bachillerato)",
+      "bach_2": "高中二年级 (2º Bachillerato)",
+      "fp": "职业教育 (FP)"
+    }
+  },
+  "survey": {
+    "progressLabel": "第 {current} 题，共 {total} 题",
+    "likertLabels": {
+      "1": "非常不同意",
+      "2": "不同意",
+      "3": "中立",
+      "4": "同意",
+      "5": "非常同意"
+    },
+    "multipleHint": "可选择多项",
+    "charactersLabel": "字符"
+  },
+  "consent": {
+    "title": "数据保护与知情同意",
+    "subtitle": "完成参与前的最后一步。",
+    "gdprHeading": "数据保护基本信息 (GDPR / LOPDGDD)",
+    "gdprBody1": "本问卷收集的数据仅用于教育领域的学术研究（硕士学位论文）。",
+    "gdprBody2": "您的参与完全自愿且保密。您的姓名不会存储在答案数据库中：系统会自动将其转换为不可逆的加密代码（哈希值），仅用于防止重复提交。",
+    "gdprBody3": "研究结果将以整体和统计方式进行分析，不会识别任何个人身份。您可以联系学校研究团队行使访问、更正或删除数据的权利。",
+    "checkboxLabel": "我已阅读数据保护信息，并知情同意参与此项学术研究。",
+    "summaryTitle": "参与摘要",
+    "summaryRole": "身份",
+    "summaryCourse": "年级",
+    "summaryAnswered": "已回答问题"
+  },
+  "thankYou": {
+    "title": "非常感谢您的参与！",
+    "subtitle": "您的回答已成功记录。您的宝贵意见将有助于改进我们的学校。",
+    "newResponseButton": "在此设备上填写另一份问卷",
+    "deviceNote": "点击此按钮将清除当前屏幕上的所有数据，以便其他人私密地填写问卷。"
+  },
+  "errors": {
+    "requiredField": "请先填写此项再继续。",
+    "invalidAge": "请输入 6 至 25 岁之间的有效年龄。",
+    "requiredQuestion": "此题为必答题。请选择或输入答案后继续。",
+    "consentRequired": "您必须同意知情同意书才能提交问卷。",
+    "duplicateTitle": "已记录该回答",
+    "duplicateMessage": "系统已记录相同身份信息的参与记录。如果有其他人想在此设备上填写，可以重新开始或检查您的信息。",
+    "duplicateBackButton": "检查我的信息",
+    "duplicateResetButton": "以其他人身份填写",
+    "networkError": "无法保存您的回答。请检查网络连接后重试。"
+  }
+}
